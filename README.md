@@ -10,7 +10,7 @@
 
 - **Mobile:** React Native (Expo & CLI), React Navigation, Redux Toolkit, Flutter
 - **Backend:** Node.js, Express, Python, Flask, REST APIs, JWT authentication
-- **Databases:** MongoDB, SQLAlchemy, SQLite, Supabase
+- **Databases:** MongoDB, SQLAlchemy, SQLite, Supabase, Postgre
 - **Frontend:** TypeScript, JavaScript, HTML5, CSS3
 - **Tools:** Git, GitHub, Expo, Postman, VS Code, AI, 
 
