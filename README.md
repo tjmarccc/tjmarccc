@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Wisdom Chukwuemeka
 
-**Mobile & Full-stack Developer | React Native | TypeScript | Node.js | Python**
+**Mobile & Full-stack Developer | React Native | TypeScript | Node.js | Python | React | Flutter**
 
 ---
 
@@ -12,7 +12,7 @@
 - **Backend:** Node.js, Express, Python, Flask, REST APIs, JWT authentication
 - **Databases:** MongoDB, SQLAlchemy, SQLite, Supabase
 - **Frontend:** TypeScript, JavaScript, HTML5, CSS3
-- **Tools:** Git, GitHub, Expo, Postman, VS Code
+- **Tools:** Git, GitHub, Expo, Postman, VS Code, AI, 
 
 
 ### 📫 Reach Me
